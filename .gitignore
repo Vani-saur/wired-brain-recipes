@@ -1,0 +1,12 @@
+# Ignore a specific file
+vendors.txt
+
+# Ignore all .log files
+*.log
+
+# Ignore a folder
+/node_modules/
+
+# Ignore everything in a folder except one file
+/config/*
+!/config/settings.json
